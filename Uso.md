@@ -1,0 +1,1 @@
+# Sección de referencia para usuario final.
