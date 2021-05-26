@@ -1,0 +1,1 @@
+# Configuración del producto (archivos de configuración).
